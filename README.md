@@ -76,3 +76,4 @@ src/
 - Swap `src/lib/mock-data.ts` for real data fetching whenever the backend
   lands; the components don't otherwise know it's mocked.
 # Secure-Requirements-Studio
+# SRS-Secure-Requirements-Studio-V2.1
